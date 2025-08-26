@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tebak Angka Canggih</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Game Tebak Angka Canggih 🎯</h1>
+
+        <div class="level-select">
+            <label>Pilih Level: </label>
+            <select id="levelSelect">
+                <option value="20">Mudah (1-20)</option>
+                <option value="50">Sedang (1-50)</option>
+                <option value="100">Sulit (1-100)</option>
+            </select>
+            <button onclick="startGame()">Mulai Game</button>
+        </div>
+
+        <div class="game-area" style="display:none;">
+            <p>Saya memikirkan angka antara 1 sampai <span id="maxNumber">20</span>.</p>
+            <input type="number" id="guessInput" placeholder="Masukkan angka">
+            <button onclick="checkGuess()">Tebak!</button>
+            <p id="result"></p>
+            <p id="attempts"></p>
+            <p id="timer">Waktu: 0 detik</p>
+            <p id="score">Skor: 0</p>
+            <p id="leaderboardTitle">🏆 Leaderboard</p>
+            <ol id="leaderboard"></ol>
+            <button onclick="restartGame()">Mulai Ulang</button>
+            <div id="confetti"></div>
+        </div>
+    </div>
+
+    <audio id="correctSound" src="sounds/correct.mp3"></audio>
+    <audio id="wrongSound" src="sounds/wrong.mp3"></audio>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(120deg, #f6d365, #fda085);
+    text-align: center;
+    padding-top: 50px;
+    color: #333;
+}
+
+.container {
+    background-color: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 120px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#result {
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 1.2em;
+    transition: all 0.5s ease;
+}
+
+#attempts, #timer, #score {
+    margin-top: 10px;
+    color: #555;
+}
+
+.level-select {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.game-area {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Animasi konfeti */
+.confetti-piece {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    animation: confetti-fall 2s linear forwards;
+    border-radius: 50%;
+}
+
+@keyframes confetti-fall {
+    0% {transform: translateY(0) rotate(0deg);}
+    100% {transform: translateY(300px) rotate(360deg);}
+}
+
+/* Leaderboard */
+#leaderboard {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 10px;
+    background-color: rgba(0,0,0,0.05);
+    border-radius: 8px;
+    text-align: left;
+    margin: 10px auto;
+    width: 80%;
+}
+
+#leaderboard li {
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+    font-weight: bold;
+}
+
+#leaderboard li:nth-child(1) {
+    color: gold;
+}
